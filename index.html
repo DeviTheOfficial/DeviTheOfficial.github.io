@@ -9,7 +9,9 @@
 <meta property="og:description" content="Three games you can play today, one coming to Steam, three mods, and the Counter-Strike finish, music and drawings I made by hand.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://devitheofficial.github.io/assets/police/hero.jpg">
+<meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="assets/art/avatar-128.png">
+<script>document.documentElement.className = 'js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
@@ -18,54 +20,117 @@
 <body>
 <a class="skip" href="#games">Skip to the games</a>
 
-<header class="top wrap">
-  <div class="who">
-    <img src="assets/art/avatar.png" width="512" height="512" alt="A cartoon head with long blond hair, round glasses and a moustache: Brady's own drawing of himself.">
-    <h1>Brady DeVore</h1>
+<nav class="hud" aria-label="Sections of this page">
+  <a class="me" href="#top" aria-label="D3VI, back to the top"><img src="assets/art/avatar-128.png" width="128" height="128" alt=""><span>D3VI</span></a>
+  <ul class="jump">
+    <li><a href="#games">Games</a></li>
+    <li><a href="#cs2">Counter-Strike</a></li>
+    <li><a href="#craft">Sound and drawing</a></li>
+    <li><a href="#mods">Mods</a></li>
+    <li><a href="#method">How I work</a></li>
+  </ul>
+  <div class="reach">
+    <a class="pdf" href="Brady-DeVore-portfolio.pdf">One-page PDF</a>
+    <a class="btn small" href="mailto:devoreofficial@gmail.com">Email me</a>
   </div>
-  <div class="intro">
-    <p class="lede">I go by D3VI. I make games on my own. I design them and tune them until they feel right, I write music and I draw, and AI coding agents now write most of the code to my direction.</p>
-    <div class="about">
-      <p>This page is the short version. There are three games you can play today and one coming to Steam, a Counter-Strike finish, music and drawings I made by hand, and three mods you can install. Each one says what my part was and how it was built.</p>
+</nav>
+
+<header class="top" id="top">
+  <div class="wrap ident">
+    <h1><span><i>Brady</i></span> <span><i>DeVore</i></span></h1>
+    <img class="face" src="assets/art/avatar.png" width="512" height="512" alt="A cartoon head with long blond hair, round glasses and a moustache: Brady's own drawing of himself.">
+    <div class="intro">
+      <p class="lede">I go by D3VI. I make games on my own. I design them and tune them until they feel right, I write music and I draw, and AI coding agents now write most of the code to my direction.</p>
+      <p class="about">This page is the short version. There are three games you can play today and one coming to Steam, a Counter-Strike finish, music and drawings I made by hand, and three mods you can install. Each one says what my part was and how it was built.</p>
       <ul class="links">
         <li><a href="mailto:devoreofficial@gmail.com">devoreofficial@gmail.com</a></li>
         <li><a href="https://github.com/DeviTheOfficial">GitHub</a></li>
         <li><a href="https://store.steampowered.com/app/3366850">Steam</a></li>
         <li><a href="https://onicatgames.itch.io">itch.io</a></li>
-        <li><a href="Brady-DeVore-portfolio.pdf">One-page PDF</a></li>
       </ul>
     </div>
   </div>
 </header>
 
-<section class="play" aria-labelledby="play-title">
+<section class="select" aria-labelledby="play-title">
   <div class="wrap">
-    <h2 id="play-title">Play something first</h2>
-    <p class="hint">Three of these run today: one in the browser, and two Windows builds you unzip and run. Snipers &amp; Airdrops comes out on Steam on January 20, 2027.</p>
-    <ul class="tiles">
-      <li class="tile">
-        <img class="shot" src="assets/zeal/shot-1-sm.jpg" width="640" height="358" alt="">
-        <h3>ZEAL</h3>
-        <p>Outrun a shadow down an endless hallway. Made by hand in five days for a game jam.</p>
-        <a class="btn" href="https://onicatgames.itch.io/zeal">Play in your browser</a>
+    <div class="select-head">
+      <h2 id="play-title">Play something first</h2>
+      <p class="hint">Three of these run today: one in the browser, and two Windows builds you unzip and run. Snipers &amp; Airdrops comes out on Steam on January 20, 2027.</p>
+    </div>
+    <ul class="panels">
+      <li class="panel" style="--accent:#6f7dff; --focus:30% 50%">
+        <div class="art">
+          <img src="assets/zeal/shot-1.jpg" width="1200" height="672" alt="">
+        </div>
+        <div class="plate">
+          <h3>ZEAL</h3>
+          <p class="state">Plays in your browser</p>
+          <div class="more" id="more-zeal">
+            <p>Outrun a shadow down an endless hallway. Made by hand in five days for a game jam.</p>
+            <div class="actions">
+              <a class="btn" href="https://onicatgames.itch.io/zeal">Play in your browser</a>
+              <a class="btn quiet" href="#zeal">About ZEAL</a>
+            </div>
+          </div>
+        </div>
       </li>
-      <li class="tile">
-        <img class="shot" src="assets/police/hero-sm.jpg" width="640" height="360" alt="">
-        <h3>The Entire Police Force</h3>
-        <p>One junk car, ten thousand cops, one endless desert road.</p>
-        <a class="btn" href="https://drive.google.com/file/d/1ddlWwUs2mc7z0duBu8Z6IWB0E1cLLs29/view">Download for Windows <small>57 MB</small></a>
+      <li class="panel" data-open style="--accent:#ffb21a; --focus:50% 62%">
+        <div class="art">
+          <img src="assets/police/hero.jpg" width="1600" height="900" alt="">
+          <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" width="960" height="540">
+            <source src="assets/police/loop.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="plate">
+          <h3>The Entire Police Force</h3>
+          <p class="state">Windows download, 57 MB</p>
+          <div class="more" id="more-police">
+            <p>One junk car, ten thousand cops, one endless desert road.</p>
+            <div class="actions">
+              <a class="btn" href="https://drive.google.com/file/d/1ddlWwUs2mc7z0duBu8Z6IWB0E1cLLs29/view">Download for Windows</a>
+              <a class="btn quiet" href="#police">About the game</a>
+            </div>
+          </div>
+        </div>
       </li>
-      <li class="tile">
-        <img class="shot" src="assets/breathing/hero-sm.jpg" width="640" height="360" alt="">
-        <h3>Breathing Room</h3>
-        <p>Horror at a slot machine that sells you your own air.</p>
-        <a class="btn" href="https://drive.google.com/file/d/1jTBeHz61w6Sspq3u4T5-3K5zZGrUvh7V/view">Download for Windows <small>51 MB</small></a>
+      <li class="panel" style="--accent:#e8463a; --focus:48% 40%">
+        <div class="art">
+          <img src="assets/breathing/hero.jpg" width="1272" height="716" alt="">
+          <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" width="960" height="540">
+            <source src="assets/breathing/loop.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="plate">
+          <h3>Breathing Room</h3>
+          <p class="state">Windows download, 51 MB</p>
+          <div class="more" id="more-breathing">
+            <p>Horror at a slot machine that sells you your own air.</p>
+            <div class="actions">
+              <a class="btn" href="https://drive.google.com/file/d/1jTBeHz61w6Sspq3u4T5-3K5zZGrUvh7V/view">Download for Windows</a>
+              <a class="btn quiet" href="#breathing">About the game</a>
+            </div>
+          </div>
+        </div>
       </li>
-      <li class="tile">
-        <img class="shot" src="assets/snipers/shot-1-sm.jpg" width="640" height="360" alt="">
-        <h3>Snipers &amp; Airdrops</h3>
-        <p>1v1 and 2v2 sniper duels over falling supply crates. Comes out on Steam on January 20, 2027.</p>
-        <a class="btn" href="https://store.steampowered.com/app/3366850">See it on Steam</a>
+      <li class="panel" style="--accent:#ff7eb6; --focus:47% 45%">
+        <div class="art">
+          <img src="assets/snipers/shot-1.jpg" width="1200" height="675" alt="">
+          <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" width="960" height="540">
+            <source src="assets/snipers/loop.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="plate">
+          <h3>Snipers &amp; Airdrops</h3>
+          <p class="state">On Steam January 20, 2027</p>
+          <div class="more" id="more-snipers">
+            <p>1v1 and 2v2 sniper duels over falling supply crates. Comes out on Steam on January 20, 2027.</p>
+            <div class="actions">
+              <a class="btn" href="https://store.steampowered.com/app/3366850">See it on Steam</a>
+              <a class="btn quiet" href="#snipers">About the game</a>
+            </div>
+          </div>
+        </div>
       </li>
     </ul>
   </div>
@@ -73,173 +138,231 @@
 
 <main>
 
-<section class="section" id="games" aria-labelledby="games-title">
+<section class="section games" id="games" aria-labelledby="games-title">
   <div class="wrap">
     <h2 id="games-title">Games</h2>
+  </div>
 
-    <article class="work" id="snipers">
-      <div class="media">
-        <div class="frame">
-          <video controls preload="none" poster="assets/snipers/trailer-poster.jpg" width="1280" height="720">
-            <source src="assets/snipers/trailer.mp4" type="video/mp4">
-          </video>
-        </div>
-        <p class="cap">The trailer: 37 seconds, with sound.</p>
-        <ul class="thumbs">
-          <li><a href="assets/snipers/shot-1.jpg"><img src="assets/snipers/shot-1-sm.jpg" width="640" height="360" loading="lazy" alt="Through a blue rifle scope: a cat agent on a rooftop, with a supply crate parachuting in behind."></a></li>
-          <li><a href="assets/snipers/shot-2.jpg"><img src="assets/snipers/shot-2-sm.jpg" width="640" height="360" loading="lazy" alt="Four agents lined up on a rainy city street at night."></a></li>
-          <li><a href="assets/snipers/shot-3.jpg"><img src="assets/snipers/shot-3-sm.jpg" width="640" height="360" loading="lazy" alt="A rainy city map seen from above the rooftops."></a></li>
-        </ul>
-      </div>
-      <div class="words">
-        <div class="wordmark"><img src="assets/snipers/logo.png" alt="Snipers &amp; Airdrops, hand-lettered wordmark" loading="lazy"></div>
-        <h3>Snipers &amp; Airdrops</h3>
+  <article class="game" id="snipers" style="--accent:#ff7eb6; --glow:url(assets/snipers/glow.jpg)">
+    <div class="wrap">
+      <header class="game-head">
+        <h3><img class="wordmark" src="assets/snipers/logo.png" width="844" height="427" alt="Snipers &amp; Airdrops"></h3>
         <p class="pitch">Headshots win fights. Airdrops win matches.</p>
-        <p>A competitive sniper game for you and your friends, 1v1 or 2v2. Supply crates keep falling into the middle of the map, so both sides have to leave cover to fight over them. Around that sit agents with abilities, movement built on dashes, slides and wall jumps, and a bolt-action rifle you build part by part.</p>
-        <p>The store page is live and the game comes out on January 20, 2027.</p>
-        <div class="actions">
-          <a class="btn" href="https://store.steampowered.com/app/3366850">See it on Steam</a>
+      </header>
+      <div class="game-body">
+        <div class="viewer" data-viewer>
+          <div class="stage">
+            <video controls preload="none" poster="assets/snipers/trailer-poster.jpg" width="1280" height="720" aria-label="Snipers &amp; Airdrops trailer">
+              <source src="assets/snipers/trailer.mp4" type="video/mp4">
+            </video>
+            <img class="still" src="assets/snipers/shot-1.jpg" loading="lazy" alt="" hidden>
+          </div>
+          <p class="cap" aria-live="polite">The trailer: 37 seconds, with sound.</p>
+          <ul class="strip">
+            <li><a class="thumb is-on" href="assets/snipers/trailer.mp4" data-kind="video" data-cap="The trailer: 37 seconds, with sound." aria-current="true"><img src="assets/snipers/trailer-poster.jpg" width="1280" height="720" loading="lazy" alt="The trailer"><span class="tag">Trailer</span></a></li>
+            <li><a class="thumb" href="assets/snipers/shot-1.jpg"><img src="assets/snipers/shot-1-sm.jpg" width="640" height="360" loading="lazy" alt="Through a blue rifle scope: a cat agent on a rooftop, with a supply crate parachuting in behind."></a></li>
+            <li><a class="thumb" href="assets/snipers/shot-2.jpg"><img src="assets/snipers/shot-2-sm.jpg" width="640" height="360" loading="lazy" alt="Four agents lined up on a rainy city street at night."></a></li>
+            <li><a class="thumb" href="assets/snipers/shot-3.jpg"><img src="assets/snipers/shot-3-sm.jpg" width="640" height="360" loading="lazy" alt="A rainy city map seen from above the rooftops."></a></li>
+          </ul>
+        </div>
+        <div class="words">
+          <p>A competitive sniper game for you and your friends, 1v1 or 2v2. Supply crates keep falling into the middle of the map, so both sides have to leave cover to fight over them. Around that sit agents with abilities, movement built on dashes, slides and wall jumps, and a bolt-action rifle you build part by part.</p>
+          <p>The store page is live and the game comes out on January 20, 2027.</p>
+          <div class="actions">
+            <a class="btn" href="https://store.steampowered.com/app/3366850">See it on Steam</a>
+          </div>
         </div>
       </div>
-      <dl class="facts">
-        <dt>Status</dt><dd>Store page live on Steam, releasing January 20, 2027</dd>
-        <dt>My part</dt><dd>I am the only developer. The design, the tuning, the music, the lettering, the trailer and the store page are mine. I publish as Onicat Games.</dd>
-        <dt>Built with</dt><dd>Unity 6, C#, Netcode for GameObjects and Steamworks, with AI coding agents working to my direction</dd>
-        <dt>Art</dt><dd>Models and textures started from a generative model I fine-tuned on my own artwork, then were cleaned up and assembled by hand. The Steam page says so too.</dd>
+      <dl class="sheet">
+        <div><dt>Status</dt><dd>Store page live on Steam, releasing January 20, 2027</dd></div>
+        <div><dt>My part</dt><dd>I am the only developer. The design, the tuning, the music, the lettering, the trailer and the store page are mine. I publish as Onicat Games.</dd></div>
+        <div><dt>Built with</dt><dd>Unity 6, C#, Netcode for GameObjects and Steamworks, with AI coding agents working to my direction</dd></div>
+        <div><dt>Art</dt><dd>Models and textures started from a generative model I fine-tuned on my own artwork, then were cleaned up and assembled by hand. The Steam page says so too.</dd></div>
       </dl>
-    </article>
+    </div>
+  </article>
 
-    <article class="work" id="zeal">
-      <div class="media">
-        <div class="frame">
-          <a href="assets/zeal/shot-1.jpg"><img src="assets/zeal/shot-1.jpg" width="1200" height="672" loading="lazy" alt="ZEAL: a hand holding a glowing red gem in front of a wall painted with a grinning blue shadow."></a>
-        </div>
-        <ul class="thumbs">
-          <li><a href="assets/zeal/cover.jpg"><img src="assets/zeal/cover-sm.jpg" width="640" height="508" loading="lazy" alt="ZEAL cover art with its wordmark."></a></li>
-          <li><a href="assets/zeal/shot-2.jpg"><img src="assets/zeal/shot-2-sm.jpg" width="640" height="361" loading="lazy" alt="A dark blue hallway with a locked door ahead and the gem in hand."></a></li>
-          <li><a href="assets/zeal/shot-3.jpg"><img src="assets/zeal/shot-3-sm.jpg" width="640" height="360" loading="lazy" alt="A hallway crossed by red laser lines."></a></li>
-        </ul>
-      </div>
-      <div class="words">
-        <h3>ZEAL</h3>
+  <article class="game" id="zeal" style="--accent:#6f7dff; --glow:url(assets/zeal/glow.jpg)">
+    <div class="wrap">
+      <header class="game-head">
+        <h3><img class="wordmark tall" src="assets/zeal/logo.png" width="900" height="657" alt="ZEAL"></h3>
         <p class="pitch">Run. The hallway is being eaten by the dark, and something is in it.</p>
-        <p>A first-person movement horror game made in five days for WHEELJAM 2 in May 2026, a jam that banned generative AI. You sprint and bunny-hop down a hallway that never ends, throw a gem and teleport to where it lands, and pick locks while the shadow closes the gap.</p>
-        <p>Out of about 40 entries it was ranked 5th for its lockpicking and 20th overall.</p>
-        <div class="actions">
-          <a class="btn" href="https://onicatgames.itch.io/zeal">Play in your browser</a>
-          <a class="btn quiet" href="https://itch.io/jam/wheeljam-2/results">Jam results</a>
+      </header>
+      <div class="game-body">
+        <div class="viewer" data-viewer>
+          <div class="stage">
+            <img class="still" src="assets/zeal/shot-1.jpg" width="1200" height="672" loading="lazy" alt="">
+          </div>
+          <p class="cap" aria-live="polite">A hand holding a glowing red gem in front of a wall painted with a grinning blue shadow.</p>
+          <ul class="strip">
+            <li><a class="thumb is-on" href="assets/zeal/shot-1.jpg" aria-current="true"><img src="assets/zeal/shot-1-sm.jpg" width="640" height="358" loading="lazy" alt="A hand holding a glowing red gem in front of a wall painted with a grinning blue shadow."></a></li>
+            <li><a class="thumb" href="assets/zeal/shot-2.jpg"><img src="assets/zeal/shot-2-sm.jpg" width="640" height="361" loading="lazy" alt="A dark blue hallway with a locked door ahead and the gem in hand."></a></li>
+            <li><a class="thumb" href="assets/zeal/shot-3.jpg"><img src="assets/zeal/shot-3-sm.jpg" width="640" height="360" loading="lazy" alt="A hallway crossed by red laser lines."></a></li>
+            <li><a class="thumb" href="assets/zeal/cover.jpg" data-fit="contain" data-bg="#0f131c"><img src="assets/zeal/cover-sm.jpg" width="640" height="508" loading="lazy" alt="ZEAL cover art with its wordmark."></a></li>
+          </ul>
+        </div>
+        <div class="words">
+          <p>A first-person movement horror game made in five days for WHEELJAM 2 in May 2026, a jam that banned generative AI. You sprint and bunny-hop down a hallway that never ends, throw a gem and teleport to where it lands, and pick locks while the shadow closes the gap.</p>
+          <p>Out of about 40 entries it was ranked 5th for its lockpicking and 20th overall.</p>
+          <div class="actions">
+            <a class="btn" href="https://onicatgames.itch.io/zeal">Play in your browser</a>
+            <a class="btn quiet" href="https://itch.io/jam/wheeljam-2/results">Jam results</a>
+          </div>
         </div>
       </div>
-      <dl class="facts">
-        <dt>Status</dt><dd>Jam prototype, free in the browser</dd>
-        <dt>My part</dt><dd>Design, code and music, all by hand</dd>
-        <dt>Built with</dt><dd>Unity 6 (WebGL), C#, Ableton Live. No generative AI.</dd>
-        <dt>Credits</dt><dd>Feel, Synty particle effects and licensed sound packs</dd>
+      <dl class="sheet">
+        <div><dt>Status</dt><dd>Jam prototype, free in the browser</dd></div>
+        <div><dt>My part</dt><dd>Design, code and music, all by hand</dd></div>
+        <div><dt>Built with</dt><dd>Unity 6 (WebGL), C#, Ableton Live. No generative AI.</dd></div>
+        <div><dt>Credits</dt><dd>Feel, Synty particle effects and licensed sound packs</dd></div>
       </dl>
-    </article>
+    </div>
+  </article>
 
-    <article class="work" id="police">
-      <div class="media">
-        <div class="frame">
-          <a href="assets/police/hero.jpg"><img src="assets/police/hero.jpg" width="1600" height="900" loading="lazy" alt="The Entire Police Force: looking back down a desert road at a horizon filled with police cars, with the pursuit counter at 10,000."></a>
-        </div>
-        <ul class="thumbs four">
-          <li><a href="assets/police/shot-1.jpg"><img src="assets/police/shot-1-sm.jpg" width="640" height="360" loading="lazy" alt="A long column of police cars swarming after the car across the desert, seen from above."></a></li>
-          <li><a href="assets/police/shot-2.jpg"><img src="assets/police/shot-2-sm.jpg" width="640" height="360" loading="lazy" alt="A police cruiser closing on the junk car on a desert highway."></a></li>
-          <li><a href="assets/police/shot-3.jpg"><img src="assets/police/shot-3-sm.jpg" width="640" height="360" loading="lazy" alt="A night chase with a helicopter and army trucks, 320 units in pursuit."></a></li>
-          <li><a href="assets/police/shot-4.jpg"><img src="assets/police/shot-4-sm.jpg" width="640" height="360" loading="lazy" alt="A mountain stage with two helicopters overhead and a checkpoint gate ahead."></a></li>
-        </ul>
-      </div>
-      <div class="words">
+  <article class="game" id="police" style="--accent:#ffb21a; --glow:url(assets/police/glow.jpg)">
+    <div class="wrap">
+      <header class="game-head">
         <h3>The Entire Police Force</h3>
         <p class="pitch">One junk car. Ten thousand cops.</p>
-        <p>An arcade chase down an endless desert road. The police never stop arriving: cruisers, then roadblocks, then helicopters, then the army. They do not just follow you. The swarm works to box you in, and a run ends when the box closes.</p>
-        <p>All ten thousand units are simulated at once with Unity's ECS and Burst. Every sound is synthesized while the game runs; there is not one audio file in the build.</p>
-        <div class="actions">
-          <a class="btn" href="https://drive.google.com/file/d/1ddlWwUs2mc7z0duBu8Z6IWB0E1cLLs29/view">Download for Windows <small>57 MB</small></a>
+      </header>
+      <div class="game-body">
+        <div class="viewer" data-viewer>
+          <div class="stage">
+            <video controls muted loop playsinline preload="none" poster="assets/police/chase-poster.jpg" width="1280" height="720" aria-label="The Entire Police Force: a clip of the chase">
+              <source src="assets/police/chase.mp4" type="video/mp4">
+            </video>
+            <img class="still" src="assets/police/hero.jpg" loading="lazy" alt="" hidden>
+          </div>
+          <p class="cap" aria-live="polite">Recorded in the editor. Autopilot is driving, and all 10,000 units are switched on at once; a normal run builds up to that number. No sound.</p>
+          <ul class="strip">
+            <li><a class="thumb is-on" href="assets/police/chase.mp4" data-kind="video" data-cap="Recorded in the editor. Autopilot is driving, and all 10,000 units are switched on at once; a normal run builds up to that number. No sound." aria-current="true"><img src="assets/police/chase-poster.jpg" width="1280" height="720" loading="lazy" alt="The chase clip"><span class="tag">Clip</span></a></li>
+            <li><a class="thumb" href="assets/police/hero.jpg"><img src="assets/police/hero-sm.jpg" width="640" height="360" loading="lazy" alt="Looking back down a desert road at a horizon filled with police cars, with the pursuit counter at 10,000."></a></li>
+            <li><a class="thumb" href="assets/police/shot-1.jpg"><img src="assets/police/shot-1-sm.jpg" width="640" height="360" loading="lazy" alt="A long column of police cars swarming after the car across the desert, seen from above."></a></li>
+            <li><a class="thumb" href="assets/police/shot-2.jpg"><img src="assets/police/shot-2-sm.jpg" width="640" height="360" loading="lazy" alt="A police cruiser closing on the junk car on a desert highway."></a></li>
+            <li><a class="thumb" href="assets/police/shot-3.jpg"><img src="assets/police/shot-3-sm.jpg" width="640" height="360" loading="lazy" alt="A night chase with a helicopter and army trucks, 320 units in pursuit."></a></li>
+            <li><a class="thumb" href="assets/police/shot-4.jpg"><img src="assets/police/shot-4-sm.jpg" width="640" height="360" loading="lazy" alt="A mountain stage with two helicopters overhead and a checkpoint gate ahead."></a></li>
+          </ul>
+        </div>
+        <div class="words">
+          <p>An arcade chase down an endless desert road. The police never stop arriving: cruisers, then roadblocks, then helicopters, then the army. They do not just follow you. The swarm works to box you in, and a run ends when the box closes.</p>
+          <p>All ten thousand units are simulated at once with Unity's ECS and Burst. Every sound is synthesized while the game runs; there is not one audio file in the build.</p>
+          <div class="actions">
+            <a class="btn" href="https://drive.google.com/file/d/1ddlWwUs2mc7z0duBu8Z6IWB0E1cLLs29/view">Download for Windows <small>57 MB</small></a>
+          </div>
         </div>
       </div>
-      <dl class="facts">
-        <dt>Status</dt><dd>Playable demo for Windows</dd>
-        <dt>My part</dt><dd>The idea, the design, the direction and the tuning of the feel</dd>
-        <dt>Built with</dt><dd>Unity 6 (URP, Entities, Burst), C#. The code was written by AI coding agents working to my direction, in about three days in November 2026.</dd>
-        <dt>Art</dt><dd>Low-poly models generated by Blender Python scripts kept in the project</dd>
-        <dt>Controls</dt><dd>W A S D to drive, Space for the handbrake, Shift for nitro, Q E F for gadgets. Gamepad works too.</dd>
+      <dl class="sheet">
+        <div><dt>Status</dt><dd>Playable demo for Windows</dd></div>
+        <div><dt>My part</dt><dd>The idea, the design, the direction and the tuning of the feel</dd></div>
+        <div><dt>Built with</dt><dd>Unity 6 (URP, Entities, Burst), C#. The code was written by AI coding agents working to my direction, in about three days in November 2026.</dd></div>
+        <div><dt>Art</dt><dd>Low-poly models generated by Blender Python scripts kept in the project</dd></div>
+        <div><dt>Controls</dt><dd>W A S D to drive, Space for the handbrake, Shift for nitro, Q E F for gadgets. Gamepad works too.</dd></div>
       </dl>
-    </article>
+    </div>
+  </article>
 
-    <article class="work" id="breathing">
-      <div class="media">
-        <div class="frame">
-          <a href="assets/breathing/hero.jpg"><img src="assets/breathing/hero.jpg" width="1272" height="716" loading="lazy" alt="Breathing Room: a slot machine with lungs on its reels, set into a wall of flesh and teeth."></a>
-        </div>
-        <ul class="thumbs four">
-          <li><a href="assets/breathing/shot-1.jpg"><img src="assets/breathing/shot-1-sm.jpg" width="640" height="360" loading="lazy" alt="The reels showing lungs and hearts in a red haze, with a prompt to click a symbol."></a></li>
-          <li><a href="assets/breathing/shot-2.jpg"><img src="assets/breathing/shot-2-sm.jpg" width="640" height="360" loading="lazy" alt="Looking down at the wrist unit, which reads 40 air, with the stage toll posted beside the machine."></a></li>
-          <li><a href="assets/breathing/shot-3.jpg"><img src="assets/breathing/shot-3-sm.jpg" width="640" height="360" loading="lazy" alt="The shop tray: an air canister priced in teeth, pliers and a bowl of teeth."></a></li>
-          <li><a href="assets/breathing/shot-4.jpg"><img src="assets/breathing/shot-4-sm.jpg" width="640" height="360" loading="lazy" alt="A hand on the lever beside the machine's mouth and the valve wheel that pays the toll."></a></li>
-        </ul>
-      </div>
-      <div class="words">
+  <article class="game" id="breathing" style="--accent:#e8463a; --glow:url(assets/breathing/glow.jpg)">
+    <div class="wrap">
+      <header class="game-head">
         <h3>Breathing Room</h3>
         <p class="pitch">A slot machine that sells you your own breath.</p>
-        <p>First-person horror played sitting at one machine. Every spin costs air. The room closes in as you run low, and the only way to buy more is to keep gambling. A run is five stages and about twenty minutes.</p>
-        <p>The rules of the game live in their own assembly with no engine in it, so bots have played thousands of full runs on the real rules to check the odds before a person sits down. All 65 sounds are synthesized by a script, and most of the models are generated from Blender Python.</p>
-        <div class="actions">
-          <a class="btn" href="https://drive.google.com/file/d/1jTBeHz61w6Sspq3u4T5-3K5zZGrUvh7V/view">Download for Windows <small>51 MB</small></a>
+      </header>
+      <div class="game-body">
+        <div class="viewer" data-viewer>
+          <div class="stage">
+            <video controls muted loop playsinline preload="none" poster="assets/breathing/play-poster.jpg" width="1280" height="720" aria-label="Breathing Room: a clip of play at the machine">
+              <source src="assets/breathing/play.mp4" type="video/mp4">
+            </video>
+            <img class="still" src="assets/breathing/hero.jpg" loading="lazy" alt="" hidden>
+          </div>
+          <p class="cap" aria-live="polite">The game's own test bot plays the first three pulls of a run, at the game's normal speed. No sound.</p>
+          <ul class="strip">
+            <li><a class="thumb is-on" href="assets/breathing/play.mp4" data-kind="video" data-cap="The game's own test bot plays the first three pulls of a run, at the game's normal speed. No sound." aria-current="true"><img src="assets/breathing/play-poster.jpg" width="1280" height="720" loading="lazy" alt="The clip of play"><span class="tag">Clip</span></a></li>
+            <li><a class="thumb" href="assets/breathing/hero.jpg"><img src="assets/breathing/hero-sm.jpg" width="640" height="360" loading="lazy" alt="A slot machine with lungs on its reels, set into a wall of flesh and teeth."></a></li>
+            <li><a class="thumb" href="assets/breathing/shot-1.jpg"><img src="assets/breathing/shot-1-sm.jpg" width="640" height="360" loading="lazy" alt="The reels showing lungs and hearts in a red haze, with a prompt to click a symbol."></a></li>
+            <li><a class="thumb" href="assets/breathing/shot-2.jpg"><img src="assets/breathing/shot-2-sm.jpg" width="640" height="360" loading="lazy" alt="Looking down at the wrist unit, which reads 40 air, with the stage toll posted beside the machine."></a></li>
+            <li><a class="thumb" href="assets/breathing/shot-3.jpg"><img src="assets/breathing/shot-3-sm.jpg" width="640" height="360" loading="lazy" alt="The shop tray: an air canister priced in teeth, pliers and a bowl of teeth."></a></li>
+            <li><a class="thumb" href="assets/breathing/shot-4.jpg"><img src="assets/breathing/shot-4-sm.jpg" width="640" height="360" loading="lazy" alt="A hand on the lever beside the machine's mouth and the valve wheel that pays the toll."></a></li>
+          </ul>
+        </div>
+        <div class="words">
+          <p>First-person horror played sitting at one machine. Every spin costs air. The room closes in as you run low, and the only way to buy more is to keep gambling. A run is five stages and about twenty minutes.</p>
+          <p>The rules of the game live in their own assembly with no engine in it, so bots have played thousands of full runs on the real rules to check the odds before a person sits down. All 65 sounds are synthesized by a script, and most of the models are generated from Blender Python.</p>
+          <div class="actions">
+            <a class="btn" href="https://drive.google.com/file/d/1jTBeHz61w6Sspq3u4T5-3K5zZGrUvh7V/view">Download for Windows <small>51 MB</small></a>
+          </div>
         </div>
       </div>
-      <dl class="facts">
-        <dt>Status</dt><dd>Vertical slice for Windows, version 0.10.14</dd>
-        <dt>My part</dt><dd>The idea, the design, the direction and the playtesting</dd>
-        <dt>Built with</dt><dd>Unity 6 (URP), C#, with AI coding agents working to my direction, in about four days in November 2026</dd>
-        <dt>Credits</dt><dd>A few Synty props, KINEMATION arm animation, Feel and DOTween</dd>
-        <dt>Controls</dt><dd>Mouse to look and click, Space to pull the lever, Tab for the paytable. Contains body horror, claustrophobia and simulated gambling.</dd>
+      <dl class="sheet">
+        <div><dt>Status</dt><dd>Vertical slice for Windows, version 0.10.14</dd></div>
+        <div><dt>My part</dt><dd>The idea, the design, the direction and the playtesting</dd></div>
+        <div><dt>Built with</dt><dd>Unity 6 (URP), C#, with AI coding agents working to my direction, in about four days in November 2026</dd></div>
+        <div><dt>Credits</dt><dd>A few Synty props, KINEMATION arm animation, Feel and DOTween</dd></div>
+        <div><dt>Controls</dt><dd>Mouse to look and click, Space to pull the lever, Tab for the paytable. Contains body horror, claustrophobia and simulated gambling.</dd></div>
       </dl>
-    </article>
-  </div>
+    </div>
+  </article>
 </section>
 
-<section class="section" id="cs2" aria-labelledby="cs2-title">
+<section class="section" id="cs2" aria-labelledby="cs2-title" style="--accent:#d8b93f">
   <div class="wrap">
     <h2 id="cs2-title">Counter-Strike 2</h2>
     <p class="sub">A weapon finish painted by hand in Substance Painter in 2023 and tested in the game with the Workshop tools, and a sticker drawn by hand.</p>
 
-    <article class="work">
-      <div class="media">
-        <div class="frame">
-          <video controls muted loop playsinline preload="none" poster="assets/cs2/cyb-clip-poster.jpg" width="1280" height="720" aria-label="Count Your Blessings in Counter-Strike 2: a white USP-S with gold tally marks on the grip, drawn, fired and inspected.">
-            <source src="assets/cs2/cyb-clip.mp4" type="video/mp4">
-          </video>
-        </div>
-        <p class="cap">A few seconds in game: draw, fire and inspect. No sound.</p>
-        <div class="wear"><img src="assets/cs2/cyb-wear.jpg" width="1600" height="200" loading="lazy" alt="The same finish at five levels of wear, the paint chipping further at each step."></div>
-        <p class="cap">Factory New, Minimal Wear, Field-Tested, Well-Worn and Battle-Scarred, left to right.</p>
-      </div>
-      <div class="words">
+    <article class="finish">
+      <header class="game-head">
         <h3>Count Your Blessings</h3>
         <p class="pitch">A USP-S that keeps score.</p>
-        <p>White and black, with tally marks in gold. I painted it in Substance Painter, set it up as a paint kit, and checked it in game at all five wear levels, from Factory New to Battle-Scarred.</p>
+      </header>
+      <div class="game-body">
+        <div class="wear">
+          <div class="wear-stage">
+            <figure class="is-on"><img src="assets/cs2/wear-0.jpg" width="1200" height="600" loading="lazy" alt="Factory New: a white USP-S with a black grip and silencer, gold tally marks along the slide and grip, the paint clean."><figcaption>Factory New</figcaption></figure>
+            <figure><img src="assets/cs2/wear-1.jpg" width="1200" height="600" loading="lazy" alt="Minimal Wear: the same pistol with the first faint scuffs."><figcaption>Minimal Wear</figcaption></figure>
+            <figure><img src="assets/cs2/wear-2.jpg" width="1200" height="600" loading="lazy" alt="Field-Tested: paint worn off the trigger guard and edges."><figcaption>Field-Tested</figcaption></figure>
+            <figure><img src="assets/cs2/wear-3.jpg" width="1200" height="600" loading="lazy" alt="Well-Worn: the white paint chipped in patches across the slide and silencer."><figcaption>Well-Worn</figcaption></figure>
+            <figure><img src="assets/cs2/wear-4.jpg" width="1200" height="600" loading="lazy" alt="Battle-Scarred: most of the white paint gone, bare grey metal with the tally marks still showing."><figcaption>Battle-Scarred</figcaption></figure>
+          </div>
+          <div class="wear-ctl">
+            <label for="wear-range">Wear it down</label>
+            <input type="range" id="wear-range" min="0" max="4" step="1" value="0">
+            <ol class="wear-stops">
+              <li><button type="button" aria-pressed="true">Factory New</button></li>
+              <li><button type="button" aria-pressed="false">Minimal Wear</button></li>
+              <li><button type="button" aria-pressed="false">Field-Tested</button></li>
+              <li><button type="button" aria-pressed="false">Well-Worn</button></li>
+              <li><button type="button" aria-pressed="false">Battle-Scarred</button></li>
+            </ol>
+          </div>
+          <p class="cap wear-cap" aria-live="polite">Factory New: wear 0.00 to 0.07. The renders are from the Workshop tools.</p>
+        </div>
+        <div class="words">
+          <p>White and black, with tally marks in gold. I painted it in Substance Painter, set it up as a paint kit, and checked it in game at all five wear levels, from Factory New to Battle-Scarred.</p>
+          <div class="clip">
+            <video controls muted loop playsinline preload="none" poster="assets/cs2/cyb-clip-poster.jpg" width="1280" height="720" aria-label="Count Your Blessings in Counter-Strike 2: a white USP-S with gold tally marks on the grip, drawn, fired and inspected.">
+              <source src="assets/cs2/cyb-clip.mp4" type="video/mp4">
+            </video>
+          </div>
+          <p class="cap">A few seconds in game: draw, fire and inspect. No sound.</p>
+        </div>
       </div>
-      <dl class="facts">
-        <dt>Status</dt><dd>Finished and tested in the Workshop tools. Not submitted to the Workshop yet.</dd>
-        <dt>My part</dt><dd>All of it, by hand</dd>
-        <dt>Built with</dt><dd>Substance Painter and the CS2 Workshop tools</dd>
+      <dl class="sheet">
+        <div><dt>Status</dt><dd>Finished and tested in the Workshop tools. Not submitted to the Workshop yet.</dd></div>
+        <div><dt>My part</dt><dd>All of it, by hand</dd></div>
+        <div><dt>Built with</dt><dd>Substance Painter and the CS2 Workshop tools</dd></div>
       </dl>
     </article>
 
     <div class="pair">
-      <article>
-        <div class="sticker">
-          <img src="assets/cs2/ct-meltdown.png" width="1141" height="1200" loading="lazy" alt="CT Meltdown: a hand-drawn cartoon gas mask, dripping, with MELT and DOWN written in its two lenses.">
-          <div>
-            <h3>CT Meltdown</h3>
-            <p>A sticker drawn by hand, with its foil and normal maps made for the game.</p>
-          </div>
+      <article class="decal">
+        <img class="die" src="assets/cs2/ct-meltdown.png" width="1141" height="1200" loading="lazy" alt="CT Meltdown: a hand-drawn cartoon gas mask, dripping, with MELT and DOWN written in its two lenses.">
+        <div>
+          <h3>CT Meltdown</h3>
+          <p>A sticker drawn by hand, with its foil and normal maps made for the game.</p>
         </div>
       </article>
-      <article>
-        <div class="frame"><img src="assets/cs2/paintkit-1.jpg" width="1200" height="750" loading="lazy" alt="PaintKit Studio: a dark desktop editor with finish styles on the left, layers on the right and a camouflaged rifle in the middle."></div>
+      <article class="tool">
+        <div class="stage"><img src="assets/cs2/paintkit-1.jpg" width="1200" height="750" loading="lazy" alt="PaintKit Studio: a dark desktop editor with finish styles on the left, layers on the right and a camouflaged rifle in the middle."></div>
         <h3>PaintKit Studio</h3>
         <p>A desktop tool I am building for making Counter-Strike skins: paint in any of the game's finish styles, bake the maps, and export the files the Workshop compiler expects. It is in development and not yet proven against a live install. Tauri, React and Rust, built with AI coding agents.</p>
       </article>
@@ -256,9 +379,9 @@
         <h3>I score my own games</h3>
         <p>Snipers &amp; Airdrops and ZEAL both run on my own music, written in Ableton Live. I make beats outside of games too.</p>
         <ul class="tracks">
-          <li><strong>ZEAL, main menu</strong><span>From the jam game above</span><audio controls preload="none" src="assets/audio/zeal-main-menu.mp3"></audio></li>
-          <li><strong>Scene 002</strong><span>Game-jam score, October 2025</span><audio controls preload="none" src="assets/audio/jam-scene-002.mp3"></audio></li>
-          <li><strong>Ending</strong><span>Game-jam score, October 2025</span><audio controls preload="none" src="assets/audio/jam-ending.mp3"></audio></li>
+          <li class="track" data-len="4:04"><div class="meta"><strong>ZEAL, main menu</strong><span>From the jam game above</span></div><audio controls preload="none" src="assets/audio/zeal-main-menu.mp3"></audio></li>
+          <li class="track" data-len="2:34"><div class="meta"><strong>Scene 002</strong><span>Game-jam score, October 2025</span></div><audio controls preload="none" src="assets/audio/jam-scene-002.mp3"></audio></li>
+          <li class="track" data-len="2:08"><div class="meta"><strong>Ending</strong><span>Game-jam score, October 2025</span></div><audio controls preload="none" src="assets/audio/jam-ending.mp3"></audio></li>
         </ul>
       </div>
       <div>
@@ -285,12 +408,18 @@
     <p class="sub">Three public mods for other people's games. Each one has a page with downloads and install steps. The ideas and the designs are mine, and AI coding agents wrote most of the code to my direction.</p>
 
     <div class="trio">
-      <article>
-        <div class="frame"><a href="assets/mods/queens-1.jpg"><img src="assets/mods/queens-1.jpg" width="1200" height="675" loading="lazy" alt="In Queen's Domain: the Whale Grinder bone blade in hand in a golden hall, beside a dragon statue holding a twenty-sided die."></a></div>
-        <ul class="thumbs two">
-          <li><a href="assets/mods/queens-manager.jpg"><img src="assets/mods/queens-manager-sm.jpg" width="640" height="440" loading="lazy" alt="The Mod Manager window: a list of mods with a details pane and a button to start the game."></a></li>
-          <li><a href="assets/mods/queens-2.jpg"><img src="assets/mods/queens-2-sm.jpg" width="640" height="360" loading="lazy" alt="The Whale Grinder blade held beside a carved stone obelisk."></a></li>
-        </ul>
+      <article class="mod" style="--accent:#d9a441">
+        <div class="viewer" data-viewer>
+          <div class="stage">
+            <img class="still" src="assets/mods/queens-1.jpg" width="1200" height="675" loading="lazy" alt="">
+          </div>
+          <p class="cap" aria-live="polite">In Queen's Domain: the Whale Grinder bone blade in hand in a golden hall, beside a dragon statue holding a twenty-sided die.</p>
+          <ul class="strip">
+            <li><a class="thumb is-on" href="assets/mods/queens-1.jpg" aria-current="true"><img src="assets/mods/queens-1.jpg" width="1200" height="675" loading="lazy" alt="In Queen's Domain: the Whale Grinder bone blade in hand in a golden hall, beside a dragon statue holding a twenty-sided die."></a></li>
+            <li><a class="thumb" href="assets/mods/queens-manager.jpg" data-fit="contain" data-bg="#061212"><img src="assets/mods/queens-manager-sm.jpg" width="640" height="440" loading="lazy" alt="The Mod Manager window: a list of mods with a details pane and a button to start the game."></a></li>
+            <li><a class="thumb" href="assets/mods/queens-2.jpg"><img src="assets/mods/queens-2-sm.jpg" width="640" height="360" loading="lazy" alt="The Whale Grinder blade held beside a carved stone obelisk."></a></li>
+          </ul>
+        </div>
         <h3>Queen's Domain Blacksmith</h3>
         <p class="pitch">New weapons for a game with no mod support, and a manager that installs and removes them.</p>
         <p>Queen's Domain ships as cooked Unreal Engine 4 files, so this began as reverse engineering: Python tools that rewrite the name tables inside cooked assets, build and unpack the game's archives, and trace a crash address back to its function.</p>
@@ -302,12 +431,18 @@
         <div class="actions"><a class="btn" href="https://github.com/DeviTheOfficial/queens-blacksmith">Open the mod page</a></div>
       </article>
 
-      <article>
-        <div class="frame"><a href="assets/mods/haunted-turnaround.jpg"><img src="assets/mods/haunted-turnaround.jpg" width="1600" height="538" loading="lazy" alt="Turnaround of one of the Surgeon's skins: a black coat with red trim and a red crescent scythe."></a></div>
-        <ul class="thumbs two">
-          <li><a href="assets/mods/haunted-2.jpg"><img class="high" src="assets/mods/haunted-2-sm.jpg" width="640" height="640" loading="lazy" alt="The Surgeon in a white coat, holding giant gold shears and a syringe gun."></a></li>
-          <li><a href="assets/mods/haunted-1.jpg"><img class="high" src="assets/mods/haunted-1-sm.jpg" width="640" height="832" loading="lazy" alt="The Mortician in a top hat, carrying a coffin that has grown long pale legs."></a></li>
-        </ul>
+      <article class="mod" style="--accent:#e2574c">
+        <div class="viewer" data-viewer>
+          <div class="stage" style="background:#1e2945">
+            <img class="still contain" src="assets/mods/haunted-turnaround.jpg" width="1600" height="538" loading="lazy" alt="">
+          </div>
+          <p class="cap" aria-live="polite">Turnaround of one of the Surgeon's skins: a black coat with red trim and a red crescent scythe.</p>
+          <ul class="strip">
+            <li><a class="thumb is-on" href="assets/mods/haunted-turnaround.jpg" data-fit="contain" data-bg="#1e2945" aria-current="true"><img src="assets/mods/haunted-turnaround.jpg" width="1600" height="538" loading="lazy" alt="Turnaround of one of the Surgeon's skins: a black coat with red trim and a red crescent scythe."></a></li>
+            <li><a class="thumb" href="assets/mods/haunted-2.jpg" data-fit="contain" data-bg="#1f2a46"><img class="high" src="assets/mods/haunted-2-sm.jpg" width="640" height="640" loading="lazy" alt="The Surgeon in a white coat, holding giant gold shears and a syringe gun."></a></li>
+            <li><a class="thumb" href="assets/mods/haunted-1.jpg" data-fit="contain"><img class="high" src="assets/mods/haunted-1-sm.jpg" width="640" height="832" loading="lazy" alt="The Mortician in a top hat, carrying a coffin that has grown long pale legs."></a></li>
+          </ul>
+        </div>
         <h3>Haunted Harvest</h3>
         <p class="pitch">Two new survivors and a family of haunted elites for Risk of Rain 2.</p>
         <p>The Surgeon and the Mortician each have a full kit, with their own models, rigs, animation and effects. The characters are built in Blender by script, so a change to a proportion or a pose is a change to code that rebuilds the rig and every clip.</p>
@@ -318,12 +453,18 @@
         <div class="actions"><a class="btn" href="https://github.com/DeviTheOfficial/haunted-harvest">Open the mod page</a></div>
       </article>
 
-      <article>
-        <div class="frame"><a href="assets/mods/techno-glyph.jpg"><img src="assets/mods/techno-glyph.jpg" width="854" height="480" loading="lazy" alt="The Glyph editor inside Minecraft: a list of programs beside a short script that lights a lantern when a player comes near."></a></div>
-        <ul class="thumbs two">
-          <li><a href="assets/mods/techno-1.jpg"><img src="assets/mods/techno-1-sm.jpg" width="640" height="360" loading="lazy" alt="The suit in game, lit cyan and holding a plasma blade."></a></li>
-          <li><a href="assets/mods/techno-2.jpg"><img src="assets/mods/techno-2-sm.jpg" width="640" height="360" loading="lazy" alt="An armoured soldier on the road to a garrison gate."></a></li>
-        </ul>
+      <article class="mod" style="--accent:#58d6f0">
+        <div class="viewer" data-viewer>
+          <div class="stage">
+            <img class="still" src="assets/mods/techno-glyph.jpg" width="854" height="480" loading="lazy" alt="">
+          </div>
+          <p class="cap" aria-live="polite">The Glyph editor inside Minecraft: a list of programs beside a short script that lights a lantern when a player comes near.</p>
+          <ul class="strip">
+            <li><a class="thumb is-on" href="assets/mods/techno-glyph.jpg" aria-current="true"><img src="assets/mods/techno-glyph.jpg" width="854" height="480" loading="lazy" alt="The Glyph editor inside Minecraft: a list of programs beside a short script that lights a lantern when a player comes near."></a></li>
+            <li><a class="thumb" href="assets/mods/techno-1.jpg"><img src="assets/mods/techno-1-sm.jpg" width="640" height="360" loading="lazy" alt="The suit in game, lit cyan and holding a plasma blade."></a></li>
+            <li><a class="thumb" href="assets/mods/techno-2.jpg"><img src="assets/mods/techno-2-sm.jpg" width="640" height="360" loading="lazy" alt="An armoured soldier on the road to a garrison gate."></a></li>
+          </ul>
+        </div>
         <h3>Technomancer</h3>
         <p class="pitch">A Minecraft suit of armour that runs the programs you write for it.</p>
         <p>Glyph is a small scripting language with its own lexer, parser and sandboxed interpreter, and an editor inside the game. Every script runs on a budget of operations per tick, shared between players, which is there to stop one player's script from stalling a server.</p>
@@ -337,7 +478,7 @@
   </div>
 </section>
 
-<section class="section" id="method" aria-labelledby="method-title">
+<section class="section band" id="method" aria-labelledby="method-title">
   <div class="wrap">
     <h2 id="method-title">How I work</h2>
     <div class="method">
@@ -356,28 +497,20 @@
 
 </main>
 
-<footer class="contact wrap">
-  <h2>Get in touch</h2>
-  <a class="mail" href="mailto:devoreofficial@gmail.com">devoreofficial@gmail.com</a>
-  <ul class="links">
-    <li><a href="https://github.com/DeviTheOfficial">GitHub</a></li>
-    <li><a href="https://store.steampowered.com/app/3366850">Steam</a></li>
-    <li><a href="https://onicatgames.itch.io">itch.io</a></li>
-    <li><a href="Brady-DeVore-portfolio.pdf">One-page PDF</a></li>
-  </ul>
-  <p class="small">Queen's Domain, Risk of Rain 2, Minecraft and Counter-Strike belong to their owners. The mods and finishes here are fan work and are not endorsed by them.</p>
+<footer class="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <a class="mail" href="mailto:devoreofficial@gmail.com">devoreofficial@gmail.com</a>
+    <ul class="links">
+      <li><a href="https://github.com/DeviTheOfficial">GitHub</a></li>
+      <li><a href="https://store.steampowered.com/app/3366850">Steam</a></li>
+      <li><a href="https://onicatgames.itch.io">itch.io</a></li>
+      <li><a href="Brady-DeVore-portfolio.pdf">One-page PDF</a></li>
+    </ul>
+    <p class="fineprint">Queen's Domain, Risk of Rain 2, Minecraft and Counter-Strike belong to their owners. The mods and finishes here are fan work and are not endorsed by them.</p>
+  </div>
 </footer>
 
-<script>
-// One track at a time.
-(function () {
-  var players = document.querySelectorAll('audio, video[controls]');
-  players.forEach(function (p) {
-    p.addEventListener('play', function () {
-      players.forEach(function (other) { if (other !== p) other.pause(); });
-    });
-  });
-})();
-</script>
+<script src="app.js" defer></script>
 </body>
 </html>
