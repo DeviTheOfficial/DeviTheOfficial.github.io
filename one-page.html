@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brady DeVore (D3VI): one-page portfolio</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+  :root { --ink:#000; --paper:#fff; --hair:#e8e2b9; --lens:#a2cfd5; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    width: 8.5in; height: 11in; overflow: hidden;
+    padding: 0.4in 0.5in 0.36in;
+    font-family: "Bricolage Grotesque", "Segoe UI", sans-serif;
+    font-size: 8.9pt; line-height: 1.33; color: var(--ink); background: var(--paper);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: underline; text-decoration-color: var(--lens); text-decoration-thickness: 1.6pt; text-underline-offset: 1.6pt; }
+  h1, h2, h3, p, ul, dl { margin: 0; padding: 0; }
+  h1, h2, h3 { font-weight: 800; font-stretch: 78%; letter-spacing: -0.012em; line-height: 1; }
+
+  header { display: grid; grid-template-columns: 1.02in 1fr auto; gap: 0.2in; align-items: end; }
+  header img { width: 1.02in; transform: rotate(-4deg); }
+  h1 { font-size: 45pt; line-height: 0.84; font-stretch: 75%; letter-spacing: -0.03em; }
+  .tag { font-size: 11pt; font-weight: 600; font-stretch: 88%; line-height: 1.2; margin-top: 5pt; }
+  .reach { list-style: none; font-size: 9.2pt; line-height: 1.5; font-weight: 600; text-align: right; white-space: nowrap; }
+
+  .strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.1in; margin-top: 0.16in; }
+  .strip figure { margin: 0; }
+  .strip img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border: 2.4pt solid var(--ink); border-radius: 8pt; background: #000; }
+  .strip figcaption { font-size: 7.4pt; font-weight: 700; margin-top: 2.5pt; }
+
+  .cols { display: grid; grid-template-columns: 1.52fr 1fr; gap: 0.3in; margin-top: 0.14in; }
+  h2 { font-size: 16pt; border-top: 3pt solid var(--ink); padding-top: 4.5pt; margin-bottom: 5pt; }
+  section + section { margin-top: 0.13in; }
+  .item { margin-bottom: 5.6pt; break-inside: avoid; }
+  .item:last-child { margin-bottom: 0; }
+  .item h3 { font-size: 11.4pt; display: inline; white-space: nowrap; }
+  .item .where { font-weight: 600; font-size: 8.5pt; margin-left: 4pt; white-space: nowrap; }
+  .item p { margin-top: 1.5pt; }
+  .lead { margin-bottom: 5pt; }
+  .plain { list-style: none; }
+  .plain li { margin-bottom: 3.4pt; }
+  .plain li:last-child { margin-bottom: 0; }
+  .box { background: var(--hair); border: 2.4pt solid var(--ink); border-radius: 10pt; padding: 7pt 9pt 8pt; }
+  .box h2 { border: 0; padding: 0; font-size: 14pt; }
+  b { font-weight: 800; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="assets/art/avatar.png" alt="">
+  <div>
+    <h1>Brady DeVore</h1>
+    <p class="tag">Also known as D3VI. I make games on my own. I design and tune them, I write music and I draw, and AI coding agents now write most of the code to my direction.</p>
+  </div>
+  <ul class="reach">
+    <li><a href="https://devitheofficial.github.io">devitheofficial.github.io</a></li>
+    <li><a href="mailto:devoreofficial@gmail.com">devoreofficial@gmail.com</a></li>
+    <li><a href="https://github.com/DeviTheOfficial">github.com/DeviTheOfficial</a></li>
+    <li><a href="https://store.steampowered.com/app/3366850">store.steampowered.com/app/3366850</a></li>
+  </ul>
+</header>
+
+<div class="strip">
+  <figure><img src="assets/snipers/shot-1-sm.jpg" alt=""><figcaption>Snipers &amp; Airdrops</figcaption></figure>
+  <figure><img src="assets/zeal/shot-1-sm.jpg" alt=""><figcaption>ZEAL</figcaption></figure>
+  <figure><img src="assets/police/hero-sm.jpg" alt=""><figcaption>The Entire Police Force</figcaption></figure>
+  <figure><img src="assets/breathing/hero-sm.jpg" alt=""><figcaption>Breathing Room</figcaption></figure>
+  <figure><img src="assets/cs2/cyb-hero-sm.jpg" alt=""><figcaption>Count Your Blessings, CS2</figcaption></figure>
+</div>
+
+<div class="cols">
+  <div>
+    <section>
+      <h2>Games</h2>
+      <div class="item">
+        <h3>Snipers &amp; Airdrops</h3><span class="where"><a href="https://store.steampowered.com/app/3366850">Steam, out January 20, 2027</a></span>
+        <p>A competitive sniper game, 1v1 or 2v2, fought over supply crates that fall into the middle of the map. Agents with abilities, dash and wall-jump movement, a rifle you build part by part. I am the only developer and publish as Onicat Games. The design, tuning, music, lettering, trailer and store page are mine. AI coding agents wrote most of the code to my direction. Models and textures started from a generative model I fine-tuned on my own artwork, then were cleaned up and assembled by hand. Unity 6, Netcode for GameObjects, Steamworks.</p>
+      </div>
+      <div class="item">
+        <h3>ZEAL</h3><span class="where"><a href="https://onicatgames.itch.io/zeal">Play in the browser: onicatgames.itch.io/zeal</a></span>
+        <p>Movement horror made by hand in five days for WHEELJAM 2 (May 2026), a jam that banned generative AI. Out of about 40 entries it was ranked 5th for its lockpicking and 20th overall. The design, code and music are mine. Unity, C#, Ableton Live.</p>
+      </div>
+      <div class="item">
+        <h3>The Entire Police Force</h3><span class="where"><a href="https://drive.google.com/file/d/1ddlWwUs2mc7z0duBu8Z6IWB0E1cLLs29/view">Windows demo, 57 MB</a></span>
+        <p>One junk car, ten thousand cops. An endless desert chase where the swarm works to box you in. All 10,000 units are simulated at once with Unity's ECS and Burst, and every sound is synthesized at runtime. The idea, design and tuning are mine; AI coding agents wrote the code to my direction.</p>
+      </div>
+      <div class="item">
+        <h3>Breathing Room</h3><span class="where"><a href="https://drive.google.com/file/d/1jTBeHz61w6Sspq3u4T5-3K5zZGrUvh7V/view">Windows vertical slice, 51 MB</a></span>
+        <p>First-person horror at a slot machine that sells you your own breath. The rules run in an engine-free assembly, so bots have played thousands of full runs to check the odds. The idea, design and playtesting are mine; AI coding agents wrote the code to my direction.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Mods you can install</h2>
+      <p class="lead">The ideas and the designs are mine. AI coding agents wrote most of the code to my direction.</p>
+      <div class="item">
+        <h3>Queen's Domain Blacksmith</h3><span class="where"><a href="https://github.com/DeviTheOfficial/queens-blacksmith">github.com/DeviTheOfficial/queens-blacksmith</a></span>
+        <p>Weapon mods for an Unreal Engine 4 game with no mod support, built on tools that rewrite cooked assets and archives, plus a Mod Manager that verifies every package, backs up saves and undoes what it installs.</p>
+      </div>
+      <div class="item">
+        <h3>Haunted Harvest</h3><span class="where"><a href="https://github.com/DeviTheOfficial/haunted-harvest">github.com/DeviTheOfficial/haunted-harvest</a></span>
+        <p>Two new survivors and haunted elites for Risk of Rain 2, with models, rigs and animation built in Blender by script.</p>
+      </div>
+      <div class="item">
+        <h3>Technomancer</h3><span class="where"><a href="https://github.com/DeviTheOfficial/technomancer">github.com/DeviTheOfficial/technomancer</a></span>
+        <p>A Minecraft suit that runs programs you write in Glyph, a small language with its own parser, sandboxed interpreter and per-tick CPU budget.</p>
+      </div>
+    </section>
+  </div>
+
+  <div>
+    <section>
+      <h2>Counter-Strike 2</h2>
+      <ul class="plain">
+        <li><b>Count Your Blessings</b>, a USP-S finish painted by hand in Substance Painter and tested in game at all five wear levels with the Workshop tools.</li>
+        <li><b>CT Meltdown</b>, a hand-drawn sticker with foil and normal maps.</li>
+        <li><b>PaintKit Studio</b>, a desktop tool for making skins. In development with AI coding agents and not yet proven against a live install.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Sound and drawing</h2>
+      <ul class="plain">
+        <li>I wrote the music for Snipers &amp; Airdrops and ZEAL in Ableton Live.</li>
+        <li>I draw Madatars, the cartoon heads; the one on this page is me. I hand-lettered the Snipers &amp; Airdrops wordmark.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Tools I work in</h2>
+      <ul class="plain">
+        <li><b>By hand:</b> Unity and C#, Substance Painter, Krita, Photoshop, Ableton Live, Premiere, Steamworks and the Counter-Strike 2 Workshop tools.</li>
+        <li><b>With AI coding agents:</b> Unity ECS and Burst, Netcode for GameObjects, Blender Python, Java, Lua, Python, PowerShell and Rust.</li>
+      </ul>
+    </section>
+
+    <section class="box">
+      <h2>How I work</h2>
+      <p style="margin-top:4pt">These are solo projects, so I use every tool that helps one person get a game built. That now includes AI coding agents. On Snipers &amp; Airdrops, The Entire Police Force, Breathing Room, PaintKit Studio and the three mods, the ideas, the design and the calls on what is good are mine; agents wrote most of the code to my direction, and I played, cut and tuned the result. ZEAL, the Counter-Strike finish and sticker, the music and the drawings were made by hand.</p>
+    </section>
+  </div>
+</div>
+
+</body>
+</html>
